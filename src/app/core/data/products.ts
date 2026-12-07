@@ -30,6 +30,8 @@ export interface Product {
   highlights: string[];
   removes?: string[];
   models?: ProductModel[];
+  /** Plant sizes offered without a list price (quoted after a site visit). */
+  capacities?: { capacity: string; suitedFor: string }[];
   image: SiteImage;
   related: string[];
   faqs: { q: string; a: string }[];
@@ -178,14 +180,21 @@ export const PRODUCTS: Product[] = [
     h1: 'Commercial RO plants for businesses and communities',
     summary: 'Reverse osmosis plant with pre-treatment for apartments, offices, institutions and businesses.',
     intro: [
-      'A commercial RO plant supplies treated water where a home purifier cannot keep up, such as apartments, offices, schools, restaurants and small industries. Water is pushed through reverse osmosis membranes that hold back most dissolved salts and impurities.',
-      'Pre-treatment vessels and cartridge filters remove particles and other contaminants first, which protects the membranes. We size the plant after testing your water and estimating your daily demand.',
+      'Industrial water treatment turns raw borewell, tanker or municipal water into water suited to its use, in a series of stages. It serves industries, apartments, offices, schools and restaurants that need larger volumes than a home purifier can supply.',
+      'Pre-treatment comes first. Sand filtration traps suspended solids and activated carbon reduces chlorine, odour and organic matter. Depending on your water, softening or antiscalant dosing controls scale, and cartridge filters catch fine particles before they reach the membranes.',
+      'A high-pressure pump then drives the water through reverse osmosis membranes, which hold back most dissolved salts and impurities. Treated water is collected in a storage tank, while the concentrated reject water is drained or reused for suitable non-drinking purposes. We design each plant after testing your water and estimating your daily demand.',
     ],
     benefits: ['Reduces dissolved salts (TDS)', 'Treated water in larger volumes than a home purifier', 'Pre-treatment helps protect the RO membranes', 'Sized to your water quality and daily demand'],
     features: ['Pre-treatment filter vessels', 'Cartridge filtration', 'High-pressure pump', 'Pressure gauges and flow meters', 'Stainless steel frame'],
     highlightsTitle: 'Features of the RO plant',
     highlights: ['Pre-treatment filter vessels', 'High-pressure pump', 'Stainless steel frame'],
     removes: ['Dissolved salts', 'Suspended particles'],
+    capacities: [
+      { capacity: '25 LPH', suitedFor: 'Small clinics, cafés and office cabins' },
+      { capacity: '50 LPH', suitedFor: 'Clinics, cafés and medium-sized offices' },
+      { capacity: '100 LPH', suitedFor: 'Restaurants, schools and apartments' },
+      { capacity: '250 LPH', suitedFor: 'Colleges, hospitals and apartment complexes' },
+    ],
     image: { src: '/assets/products/commercial-ro-plant.webp', alt: 'Commercial RO plant with two filter vessels, dosing tank, cartridge filters and pump' },
     related: ['sand-filters', 'carbon-filters', 'water-softeners'],
     faqs: [{ q: 'What size of RO plant do I need?', a: 'It depends on your daily water demand and the TDS of your supply. We test your water on site and recommend a capacity.' }],

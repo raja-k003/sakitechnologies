@@ -79,6 +79,28 @@
   </section>
 }
 
+@if (product.capacities?.length) {
+  <section class="section" aria-labelledby="capacity-title">
+    <div class="container">
+      <h2 id="capacity-title">Plant capacities</h2>
+      <p class="muted">LPH means litres of treated water per hour. We recommend a size after testing your water and estimating daily use.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr><th scope="col">Capacity</th><th scope="col">Suited for</th></tr>
+          </thead>
+          <tbody>
+            @for (c of product.capacities; track c.capacity) {
+              <tr><th scope="row">{{ c.capacity }}</th><td>{{ c.suitedFor }}</td></tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="note"><a routerLink="/contact">Ask for a quote</a></p>
+    </div>
+  </section>
+}
+
 <section class="section" [class.section--alt]="product.models?.length" aria-labelledby="pfaq-title">
   <div class="container">
     <h2 id="pfaq-title">Questions about the {{ product.name.toLowerCase() }}</h2>

@@ -27,7 +27,7 @@ export const RO_PURIFIERS: RoPurifier[] = [
     mounting: 'Wall mount',
     stages: ['RO', 'UF', 'UV', 'Alkaline', 'Copper'],
     highlights: ['11 W UV lamp', 'Suits input TDS below 500 ppm', 'LED indicators'],
-    image: image('ro-uv-alkaline-water-purifier', 'Wall-mounted RO + UV + alkaline water purifier with its box'),
+    image: image('ro-uv-alkaline-water-purifier', 'Black Lexzon wall-mounted RO water purifier with a clear tank and front tap'),
   },
   {
     name: 'Euro Hot & Normal RO (Marino Hot)',
@@ -36,7 +36,7 @@ export const RO_PURIFIERS: RoPurifier[] = [
     mounting: 'Wall mount',
     stages: ['RO', 'UV', 'Alkaline', 'Copper'],
     highlights: ['Hot and normal water', 'Smart glass touch panel', 'Auto level sensor', 'Food-grade ABS body'],
-    image: image('ro-hot-normal-water-purifier', 'Hot and normal RO + UV water purifiers with glass touch panels'),
+    image: image('ro-hot-normal-water-purifier', 'Euro wall-mounted hot and normal water purifier with two taps and a drip tray'),
   },
   {
     name: 'Kent Sterling Star (Under-counter)',

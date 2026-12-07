@@ -43,6 +43,19 @@ export class Services {
     { icon: 'shield', title: 'Troubleshooting & repair', text: 'Help with low output, high TDS, pump faults and leaks.' },
     { icon: 'users', title: 'Operator guidance', text: 'We show your staff how to run the plant day to day and what warning signs to watch for.' },
   ];
+  protected readonly industrialFeatures = [
+    { icon: 'layers', title: 'Multi-stage pre-treatment', text: 'Multi-grade sand and activated carbon filters, with antiscalant dosing where your water needs it, protect the membranes.' },
+    { icon: 'gauge', title: 'High-pressure pumping', text: 'Multistage pumps and membrane housings selected for your capacity and the salt level of your feed water.' },
+    { icon: 'timer', title: 'Controls & monitoring', text: 'Control panel options with auto-flushing, dry-run and low-pressure protection, and TDS and flow readings.' },
+    { icon: 'drop', title: 'Water recovery', text: 'Reject recirculation can be designed in, where your water allows, to reduce the water sent to drain.' },
+    { icon: 'wrench', title: 'Membrane cleaning', text: 'Clean-in-place (CIP) arrangements to wash scale and fouling out of the membranes.' },
+    { icon: 'shield', title: 'Installation & AMC', text: 'Water analysis, plant layout, installation, commissioning and annual maintenance contracts.' },
+  ];
+  protected readonly industrialFaqs = [
+    { q: 'What capacity does my unit need?', a: 'It depends on your daily water demand, operating hours and feed water quality. We test the water and size the plant before quoting.' },
+    { q: 'How long does delivery and installation take?', a: 'It depends on the capacity and the options chosen. We confirm the schedule with your proposal.' },
+    { q: 'Do industrial RO membranes need cleaning?', a: 'Yes. Periodic cleaning removes scale and fouling. How often depends on your feed water and how well the pre-treatment is maintained.' },
+  ];
   protected readonly highlights = [
     'High output with low maintenance',
     'Longer life for appliances, fittings and clothes',
