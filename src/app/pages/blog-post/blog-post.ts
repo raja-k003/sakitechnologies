@@ -38,7 +38,7 @@ export class BlogPostPage {
   protected readonly progress = signal(0);
   protected readonly activeId = signal('');
   protected readonly copied = signal(false);
-  protected readonly shareText = `${this.post.title} – ${SITE.name}`;
+  protected readonly shareText = `${this.post.title} – saki-soft`;
 
   constructor() {
     const p = this.post;
@@ -106,7 +106,7 @@ export class BlogPostPage {
   }
 
   protected enquiry(): string {
-    return whatsappLink(`Hi ${SITE.name}, I read "${this.post.title}" and would like some advice.`);
+    return whatsappLink(`Hi saki-soft, I read "${this.post.title}" and would like some advice.`);
   }
 
   private pageUrl(): string {

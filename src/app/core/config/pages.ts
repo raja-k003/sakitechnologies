@@ -116,7 +116,7 @@ export const PAGES = {
   contact: {
     path: '/contact',
     title: 'Contact Us – Free Water Test in Chennai',
-    description: 'Call +91 86107 57583 or send an enquiry to book a water test. Visit us at Mettu St, Kuppusamy Nagar, Ayanavaram, Chennai. Open Mon–Sat, 9 am–5 pm.',
+    description: 'Call +91 90944 77662 or send an enquiry to book a water test. Visit us at Mettu St, Kuppusamy Nagar, Ayanavaram, Chennai. Open Mon–Sat, 9 am–5 pm.',
     indexable: true,
     changefreq: 'yearly',
     priority: 0.8,

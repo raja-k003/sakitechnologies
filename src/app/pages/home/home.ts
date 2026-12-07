@@ -59,6 +59,7 @@ export class Home {
     'sand-filters': { icon: 'layers', tone: 70, shade: 26, shortName: 'sand filters' },
     'iron-filters': { icon: 'magnet', tone: 0, shade: 34, shortName: 'iron filters' },
     'carbon-filters': { icon: 'leaf', tone: 55, shade: 22, shortName: 'carbon filters' },
+    'commercial-ro-plant': { icon: 'gauge', tone: 85, shade: 28, shortName: 'RO plants' },
   };
   /** Folding cards in the products section: every product, then the RO purifiers. */
   protected readonly foldCards = [

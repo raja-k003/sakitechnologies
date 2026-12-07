@@ -54,6 +54,34 @@
   </div>
 </section>
 
+<section class="section sv-ro" id="commercial-ro-plant" aria-labelledby="ro-title">
+  <div class="container">
+    <header class="sv-head">
+      <p class="sv-eyebrow">Commercial RO</p>
+      <h2 id="ro-title">Commercial RO Plant installation and service</h2>
+    </header>
+    <div class="sv-ro__intro">
+      <div class="sv-ro__photo"><img [ngSrc]="roImg.src" [alt]="roImg.alt" fill sizes="(min-width: 900px) 45vw, 100vw" /></div>
+      <div>
+        <p>We supply, install and service reverse osmosis plants for apartments, offices, schools, restaurants and small industries. Each plant is sized after we test your water and estimate your daily demand, with pre-treatment chosen to protect the RO membranes.</p>
+        <div class="btn-row">
+          <a appButton routerLink="/contact">Request a site visit <app-icon name="arrow-right" [size]="18" /></a>
+          <a appButton variant="outline" routerLink="/products/commercial-ro-plant">View the RO plant</a>
+        </div>
+      </div>
+    </div>
+    <ul class="sv-grid card-list">
+      @for (s of roServices; track s.title; let i = $index) {
+        <li class="svc" [style.--i]="i">
+          <span class="svc__icon"><app-icon [name]="s.icon" [size]="30" /></span>
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.text }}</p>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
 <section class="sv-proc" aria-labelledby="proc-title">
   <div class="sv-proc__glow" aria-hidden="true"></div>
   <div class="container">

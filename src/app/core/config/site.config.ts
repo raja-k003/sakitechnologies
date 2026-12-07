@@ -31,7 +31,7 @@ export const SITE = {
   },
   brochureUrl: '/brochures/saki-brochure.pdf',
   phones: [
-    { display: '+91 86107 57583', e164: '+918610757583' },
+    { display: '+91 90944 77662', e164: '+919094477662' },
   ],
   whatsapp: { display: '+91 86107 57583', number: '918610757583' },
   email: 'hello@sakitechnologies.com',

@@ -168,6 +168,28 @@ export const PRODUCTS: Product[] = [
     related: ['sand-filters', 'iron-filters', 'water-softeners'],
     faqs: [{ q: 'Does a carbon filter make water safe to drink?', a: 'A carbon filter improves taste and odour and removes many chemicals, but it does not remove dissolved salts or all microorganisms. For drinking water we recommend an RO + UV purifier.' }],
   },
+  {
+    slug: 'commercial-ro-plant',
+    name: 'Commercial RO Plant',
+    category: 'purifiers',
+    seoTitle: 'Commercial RO Plant in Chennai',
+    seoDescription:
+      'Commercial RO plants for apartments, offices, schools and businesses in Chennai. Reduce dissolved salts, with pre-treatment sized to your water.',
+    h1: 'Commercial RO plants for businesses and communities',
+    summary: 'Reverse osmosis plant with pre-treatment for apartments, offices, institutions and businesses.',
+    intro: [
+      'A commercial RO plant supplies treated water where a home purifier cannot keep up, such as apartments, offices, schools, restaurants and small industries. Water is pushed through reverse osmosis membranes that hold back most dissolved salts and impurities.',
+      'Pre-treatment vessels and cartridge filters remove particles and other contaminants first, which protects the membranes. We size the plant after testing your water and estimating your daily demand.',
+    ],
+    benefits: ['Reduces dissolved salts (TDS)', 'Treated water in larger volumes than a home purifier', 'Pre-treatment helps protect the RO membranes', 'Sized to your water quality and daily demand'],
+    features: ['Pre-treatment filter vessels', 'Cartridge filtration', 'High-pressure pump', 'Pressure gauges and flow meters', 'Stainless steel frame'],
+    highlightsTitle: 'Features of the RO plant',
+    highlights: ['Pre-treatment filter vessels', 'High-pressure pump', 'Stainless steel frame'],
+    removes: ['Dissolved salts', 'Suspended particles'],
+    image: { src: '/assets/products/commercial-ro-plant.webp', alt: 'Commercial RO plant with two filter vessels, dosing tank, cartridge filters and pump' },
+    related: ['sand-filters', 'carbon-filters', 'water-softeners'],
+    faqs: [{ q: 'What size of RO plant do I need?', a: 'It depends on your daily water demand and the TDS of your supply. We test your water on site and recommend a capacity.' }],
+  },
 ];
 
 export const PRODUCT_SLUGS = new Set(PRODUCTS.map((p) => p.slug));

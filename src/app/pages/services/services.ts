@@ -34,6 +34,15 @@ export class Services {
     { icon: 'drop', title: 'RO purifier service', text: 'Supply, installation and servicing of RO + UV purifiers for safe drinking water.' },
     { icon: 'users', title: 'Apartments & businesses', text: 'Larger-capacity plants sized for apartment blocks, offices and commercial kitchens.' },
   ];
+  protected readonly roImg = { src: '/assets/products/commercial-ro-plant.webp', alt: 'Commercial RO plant with two filter vessels, dosing tank, cartridge filters and pump' };
+  protected readonly roServices = [
+    { icon: 'gauge', title: 'Site survey & sizing', text: 'We test your water, estimate daily demand and check space, power and drainage before recommending a capacity.' },
+    { icon: 'wrench', title: 'Installation & commissioning', text: 'Pre-treatment vessels, pump, membranes and pipework are installed, then the plant is run and checked on site.' },
+    { icon: 'layers', title: 'Filter & membrane replacement', text: 'Cartridge filters, filter media and RO membranes are checked and replaced when performance drops.' },
+    { icon: 'timer', title: 'Maintenance visits', text: 'Backwashing, dosing checks, and pressure, flow and TDS readings to keep the plant working properly.' },
+    { icon: 'shield', title: 'Troubleshooting & repair', text: 'Help with low output, high TDS, pump faults and leaks.' },
+    { icon: 'users', title: 'Operator guidance', text: 'We show your staff how to run the plant day to day and what warning signs to watch for.' },
+  ];
   protected readonly highlights = [
     'High output with low maintenance',
     'Longer life for appliances, fittings and clothes',

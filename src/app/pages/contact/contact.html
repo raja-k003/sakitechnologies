@@ -18,17 +18,17 @@
 <section class="ct-quick" aria-label="Quick contact options">
   <ul class="container ct-quick__grid card-list">
     <li>
-      <a class="qc" [href]="'tel:' + site.phones[0].e164">
-        <span class="qc__icon"><app-icon name="phone" [size]="24" /></span>
-        <span class="qc__label">Call us</span>
-        <span class="qc__value">{{ site.phones[0].display }}</span>
-      </a>
-    </li>
-    <li>
       <a class="qc qc--wa" [href]="wa" target="_blank" rel="noopener">
         <span class="qc__icon"><app-icon name="whatsapp" [size]="24" /></span>
         <span class="qc__label">WhatsApp</span>
         <span class="qc__value">{{ site.whatsapp.display }} <span class="visually-hidden">(opens in a new tab)</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="qc" [href]="'tel:' + site.phones[0].e164">
+        <span class="qc__icon"><app-icon name="phone" [size]="24" /></span>
+        <span class="qc__label">Call us</span>
+        <span class="qc__value">{{ site.phones[0].display }}</span>
       </a>
     </li>
     <li>
@@ -65,6 +65,10 @@
           <div><h3>Visit</h3><p>{{ address }}</p><a class="item__link" [href]="mapsUrl" target="_blank" rel="noopener">Get directions <app-icon name="arrow-right" [size]="14" /><span class="visually-hidden">(opens Google Maps in a new tab)</span></a></div>
         </div>
         <div class="item">
+          <span class="item__icon item__icon--wa"><app-icon name="whatsapp" [size]="22" /></span>
+          <div><h3>WhatsApp</h3><p><a [href]="wa" target="_blank" rel="noopener">{{ site.whatsapp.display }} <span class="visually-hidden">(opens in a new tab)</span></a></p></div>
+        </div>
+        <div class="item">
           <span class="item__icon"><app-icon name="phone" [size]="22" /></span>
           <div>
             <h3>Call</h3>
@@ -72,10 +76,6 @@
               <p><a [href]="'tel:' + p.e164">{{ p.display }}</a></p>
             }
           </div>
-        </div>
-        <div class="item">
-          <span class="item__icon item__icon--wa"><app-icon name="whatsapp" [size]="22" /></span>
-          <div><h3>WhatsApp</h3><p><a [href]="wa" target="_blank" rel="noopener">{{ site.whatsapp.display }} <span class="visually-hidden">(opens in a new tab)</span></a></p></div>
         </div>
         <div class="item">
           <span class="item__icon"><app-icon name="mail" [size]="22" /></span>
