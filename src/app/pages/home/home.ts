@@ -69,18 +69,47 @@ export class Home {
     })),
     {
       category: 'purifiers' as ProductCategory, name: 'RO water purifiers', summary: 'RO + UV purifiers with alkaline and copper stages for safe drinking water, from Kent, Aqua and more.',
-      link: '/products/ro-water-purifiers', image: { src: '/assets/products/ro-water-purifier.webp', alt: 'Aqua Innovica RO water purifier' }, fromPrice: 9990 as number | undefined,
+      link: '/products/ro-water-purifiers', image: { src: '/assets/products/aqua-innovica-ro-water-purifier.webp', alt: 'Aqua Innovica RO water purifier' }, fromPrice: 9990 as number | undefined,
       detailTitle: 'Why choose our RO purifiers', points: this.roHighlights.slice(0, 3), icon: 'sparkle', tone: 100, shade: 30, shortName: 'RO purifiers',
     },
   ];
-  protected readonly foldTabs: { id: 'all' | ProductCategory; label: string }[] = [{ id: 'all', label: 'All products' }, ...PRODUCT_CATEGORIES];
+  protected readonly foldTabs: { id: 'all' | ProductCategory; label: string }[] = [{ id: 'all', label: 'All products' }, ...PRODUCT_CATEGORIES.filter((c) => this.foldCards.some((f) => f.category === c.id))];
   protected readonly foldFilter = signal<'all' | ProductCategory>('all');
   protected readonly visibleFold = computed(() => this.foldCards.filter((c) => this.foldFilter() === 'all' || c.category === this.foldFilter()));
-  protected readonly roImage = { src: '/assets/products/ro-water-purifier.webp', alt: 'Aqua Innovica RO water purifier' };
+  protected readonly roImage = { src: '/assets/products/aqua-innovica-ro-water-purifier.webp', alt: 'Aqua Innovica RO water purifier' };
   protected readonly testimonials = TESTIMONIALS.slice(0, 3);
   protected readonly allTestimonials = TESTIMONIALS;
   protected readonly posts = sortedPosts().slice(0, 5);
 
+
+  /** RO plant section. Capacities match the product and services pages. */
+  protected readonly roPlants: { title: string; text: string; link: string; linkText: string }[] = [
+    {
+      title: 'Commercial RO Plant Manufacturer',
+      text: 'Commercial RO plants from 25 to 250 LPH for clinics, cafés, offices, schools, restaurants, hospitals and apartment complexes.',
+      link: '/products/commercial-ro-plant', linkText: 'See commercial RO plants',
+    },
+    {
+      title: 'Industrial RO Plant Supplier',
+      text: 'Custom-built reverse osmosis plants from 1,000 LPH upwards for factories, food processing and bottling units, pharmaceutical manufacturers and large institutions.',
+      link: '/industrial-ro-plants', linkText: 'Explore industrial RO plants',
+    },
+    {
+      title: 'Industrial Water Treatment Plant',
+      text: 'Multi-grade sand and activated carbon pre-treatment, antiscalant dosing where your water needs it, high-pressure pumps and RO membranes in one plant.',
+      link: '/industrial-water-treatment-plants', linkText: 'How the treatment stages work',
+    },
+    {
+      title: 'Commercial Water Purification System',
+      text: 'Reverse osmosis with pre-treatment reduces dissolved salts and suspended particles in borewell, tanker or municipal water for businesses and communities.',
+      link: '/products/commercial-ro-plant', linkText: 'View purification features',
+    },
+    {
+      title: 'RO Plant Installation',
+      text: 'We install the vessels, pump, membranes and pipework, commission the plant on site, train your staff and offer annual maintenance contracts.',
+      link: '/ro-plant-services', linkText: 'Installation and maintenance services',
+    },
+  ];
 
   protected readonly benefits = [
     { icon: 'gauge', title: 'High output', text: 'Maximise efficiency. High output and low maintenance for superior water solutions.', link: '/products/water-softeners' },
@@ -94,12 +123,12 @@ export class Home {
 
   /** Set `photo` (e.g. '/images/benefit-skin.webp') to show a real photo instead of the illustrated panel. hue shifts the panel colour. */
   protected readonly softenerBenefits: { icon: string; title: string; text: string; hue: number; photo?: string }[] = [
-    { icon: 'flame', title: 'Heats water faster', text: 'Softened water speeds up the heating process. Reduced energy consumption and lower utility bills.', hue: 0, photo: '/images/benefit-heats-water-faster.webp' },
-    { icon: 'sparkle', title: 'Soft skin and soft hair', text: 'Soft water helps soaps lather and rinse, making your skin and hair much softer.', hue: 18, photo: '/images/benefit-soft-skin-hair.webp' },
-    { icon: 'shield', title: 'Longer-lasting appliances', text: 'A water softener makes soaps work more efficiently and elongates the life of your appliances.', hue: -14, photo: '/images/benefit-longer-lasting-appliances.webp' },
-    { icon: 'utensils', title: 'Saves dishes', text: 'Helps keep your dishes spotless and makes silverware and glasses cleaner and shinier.', hue: 10, photo: '/images/benefit-saves-dishes.webp' },
-    { icon: 'layers', title: 'Improves life of linens', text: 'A water softener helps prevent colour fading and keeps your linens soft.', hue: -8, photo: '/images/benefit-life-of-linens.webp' },
-    { icon: 'shirt', title: 'Softer fabrics', text: 'Soft water preserves fabrics, enhancing durability and vibrancy effortlessly.', hue: 22, photo: '/images/benefit-softer-fabrics.webp' },
+    { icon: 'flame', title: 'Heats water faster', text: 'Softened water speeds up the heating process. Reduced energy consumption and lower utility bills.', hue: 0, photo: '/images/soft-water-geyser-washing-machine.webp' },
+    { icon: 'sparkle', title: 'Soft skin and soft hair', text: 'Soft water helps soaps lather and rinse, making your skin and hair much softer.', hue: 18, photo: '/images/hard-water-hair-damage.webp' },
+    { icon: 'shield', title: 'Longer-lasting appliances', text: 'A water softener makes soaps work more efficiently and elongates the life of your appliances.', hue: -14, photo: '/images/water-softener-appliance-protection.webp' },
+    { icon: 'utensils', title: 'Saves dishes', text: 'Helps keep your dishes spotless and makes silverware and glasses cleaner and shinier.', hue: 10, photo: '/images/hard-water-scale-tap-shower-head.webp' },
+    { icon: 'layers', title: 'Improves life of linens', text: 'A water softener helps prevent colour fading and keeps your linens soft.', hue: -8, photo: '/images/soft-water-towels-linen.webp' },
+    { icon: 'shirt', title: 'Softer fabrics', text: 'Soft water preserves fabrics, enhancing durability and vibrancy effortlessly.', hue: 22, photo: '/images/soft-water-clothes-fabrics.webp' },
   ];
 
   protected readonly certs = ['ISO 18001:2007', 'ISO 9001:2015', 'ISO 14001:2015'];

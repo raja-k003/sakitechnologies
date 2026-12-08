@@ -75,6 +75,33 @@
   </div>
 </section>
 
+<section class="section section--alt roplant" aria-labelledby="roplant-title">
+  <div class="container">
+    <app-section-heading
+      headingId="roplant-title"
+      [center]="true"
+      eyebrow="RO plants"
+      title="Industrial RO Plant Manufacturer in Chennai"
+      lead="Saki Technologies is a commercial RO plant manufacturer and industrial RO plant supplier in Chennai. We test your water, then size and build the plant around your daily demand and available space."
+    />
+    <ul class="roplant__grid card-list">
+      @for (r of roPlants; track r.title) {
+        <li class="roplant__card">
+          <h3>{{ r.title }}</h3>
+          <p>{{ r.text }}</p>
+          <a [routerLink]="r.link">{{ r.linkText }} <app-icon name="arrow-right" [size]="16" /></a>
+        </li>
+      }
+    </ul>
+    <div class="roplant__area">
+      <h3>RO Plant Manufacturer in Tamil Nadu</h3>
+      <p>Looking for an <strong>Industrial RO Plant in Chennai</strong> for your factory or processing unit? As an <strong>Industrial Water Treatment Company in Chennai</strong>, we start with your water analysis and design the pre-treatment and reverse osmosis stages to suit it.</p>
+      <p>We also take enquiries for a <strong>Commercial RO Plant in Tamil Nadu</strong>, for apartments, hotels, hospitals, schools and offices. Tell us your location, water source and daily demand, and we will advise on the right capacity.</p>
+    </div>
+    <p class="prod-cta"><a appButton size="lg" routerLink="/contact">Get an RO plant quote <app-icon name="arrow-right" [size]="18" /></a></p>
+  </div>
+</section>
+
 <!--
 <section class="section section--alt services-sec" aria-labelledby="benefits-title">
   <div class="container">

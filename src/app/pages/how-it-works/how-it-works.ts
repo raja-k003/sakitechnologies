@@ -125,7 +125,7 @@ import { SectionHeading } from '../../shared/ui/section-heading';
 })
 export class HowItWorks {
   protected readonly breadcrumbs = crumbs({ label: 'How it works' });
-  protected readonly img = image('water-softener-home-plumbing-diagram', 'Diagram of a water softener connected to a home’s sump, overhead tank and taps');
+  protected readonly img = image('saki-technician-ro-plant', 'Technician beside a Saki RO water treatment plant');
   protected readonly process = [
     { icon: 'drop', title: 'Hard water enters', text: 'Water from your sump or borewell flows into the resin tank.' },
     { icon: 'magnet', title: 'Resin captures minerals', text: 'Resin beads hold calcium and magnesium ions and release sodium ions in exchange.' },

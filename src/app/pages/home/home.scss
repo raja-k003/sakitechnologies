@@ -361,7 +361,7 @@
 /* ---- how we work ---- */
 .proc { position: relative; isolation: isolate; overflow: hidden; color: #fff;
   background: linear-gradient(170deg, color-mix(in srgb, var(--color-primary) 40%, #020617), color-mix(in srgb, var(--color-primary) 62%, #020617)); }
-.proc::before { content: ''; position: absolute; inset: -5%; z-index: -2; background: url('/images/water-softener-automatic-valve.webp') right 8% center / auto 120% no-repeat; opacity: .1; filter: blur(5px) grayscale(.4); }
+.proc::before { content: ''; position: absolute; inset: -5%; z-index: -2; background: url('/assets/products/water-softener-plant-chennai.webp') right 8% center / auto 120% no-repeat; opacity: .1; filter: blur(5px) grayscale(.4); }
 .proc__fx { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
 .proc__glow { position: absolute; left: 50%; top: -12rem; width: 46rem; height: 24rem; translate: -50% 0; border-radius: 50%; filter: blur(90px); opacity: .45;
   background: var(--color-accent, var(--color-primary)); animation: hero-roam 18s ease-in-out infinite alternate; }
@@ -450,3 +450,13 @@
 @keyframes lb-pop { from { opacity: 0; transform: scale(.94); } }
 @media (max-width: 600px) { .lb { grid-template-columns: 1fr; align-content: center; } .lb__prev, .lb__next { position: absolute; bottom: 1rem; } .lb__prev { left: calc(50% - 3.5rem); } .lb__next { left: calc(50% + .5rem); } }
 @media (prefers-reduced-motion: reduce) { .act__grid > li, .lb, .lb__fig { animation: none; } .act__item, .act__item img, .act__overlay, .lb__btn { transition: none; } }
+
+/* RO plant section */
+.roplant__grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25rem; }
+.roplant__card { display: flex; flex-direction: column; gap: .5rem; flex: 1 1 18rem; max-width: 24rem; padding: 1.5rem; border: 1px solid var(--color-border); border-radius: 1.25rem; background: var(--color-surface);
+  h3 { margin: 0; font-size: var(--font-size-lg); }
+  p { margin: 0; color: var(--color-text-muted); }
+  a { margin-top: auto; padding-top: .5rem; display: inline-flex; align-items: center; gap: .35rem; font-weight: 700; } }
+.roplant__area { max-width: 48rem; margin: 2rem auto 0; text-align: center;
+  h3 { font-size: var(--font-size-lg); }
+  p { color: var(--color-text-muted); } }

@@ -4,9 +4,10 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { SITE, whatsappLink } from '../../core/config/site.config';
 import { Product, findProduct, lowestPrice } from '../../core/data/products';
 import { crumbs } from '../../core/seo/breadcrumbs';
-import { productSchema } from '../../core/seo/schema';
+import { faqSchema, productSchema } from '../../core/seo/schema';
 import { SeoService } from '../../core/seo/seo.service';
 // import { CtaBand } from '../../shared/ui/cta-band';
+import { ContentSections } from '../../shared/ui/content-sections';
 import { ButtonDirective } from '../../shared/ui/button';
 import { Icon } from '../../shared/ui/icon';
 import { InrPipe } from '../../shared/ui/inr.pipe';
@@ -19,7 +20,7 @@ import { ProductCard } from '../../shared/ui/product-card';
  */
 @Component({
   selector: 'app-product-detail',
-  imports: [NgOptimizedImage, RouterLink, PageHeader, ButtonDirective, Icon, InrPipe, ProductCard],
+  imports: [NgOptimizedImage, RouterLink, PageHeader, ButtonDirective, Icon, InrPipe, ProductCard, ContentSections],
   templateUrl: './product-detail.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   styles: `
@@ -55,7 +56,7 @@ export class ProductDetail {
       type: 'product',
       image: { url: p.image.src, alt: p.image.alt },
       breadcrumbs: this.breadcrumbs,
-      jsonLd: schema ? [schema] : [],
+      jsonLd: [...(schema ? [schema] : []), faqSchema(p.faqs)],
     });
   }
 }

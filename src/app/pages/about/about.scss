@@ -38,7 +38,7 @@
 /* ---------- benefits ---------- */
 .adv { position: relative; isolation: isolate; overflow: hidden; padding-block: clamp(3rem, 2rem + 4vw, 5.5rem); color: #fff;
   background: linear-gradient(160deg, color-mix(in srgb, var(--color-primary) 42%, #020617), color-mix(in srgb, var(--color-primary) 62%, #020617)); }
-.adv::before { content: ''; position: absolute; inset: -5%; z-index: -1; background: url('/images/water-softener-automatic-valve.webp') right 10% center / auto 125% no-repeat; opacity: .1; filter: blur(5px) grayscale(.4); }
+.adv::before { content: ''; position: absolute; inset: -5%; z-index: -1; background: url('/assets/products/water-softener-plant-chennai.webp') right 10% center / auto 125% no-repeat; opacity: .1; filter: blur(5px) grayscale(.4); }
 .adv::after { content: ''; position: absolute; z-index: -1; left: 50%; top: -10rem; width: 44rem; height: 22rem; translate: -50% 0; border-radius: 50%; filter: blur(90px); opacity: .4; background: var(--color-accent, var(--color-primary)); }
 .adv__head { text-align: center; margin-bottom: clamp(1.75rem, 1rem + 3vw, 3rem); h2 { color: #fff; margin: 0 auto; max-width: 36rem; } }
 .adv__eyebrow { margin: 0 0 .6rem; font-weight: 700; color: color-mix(in srgb, var(--color-accent, #fff) 55%, #fff); }
@@ -58,7 +58,7 @@
   h3 { margin: .5rem 0 0; } p { margin: 0 0 auto; font-size: var(--font-size-sm); color: var(--color-text-muted); } }
 .fm__media { position: relative; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; border-radius: .9rem; background: var(--color-surface-alt);
   &::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, color-mix(in srgb, var(--color-primary) 28%, transparent)); opacity: 0; transition: opacity .35s ease; }
-  img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .7, .2, 1); } }
+  img { width: 100%; height: 100%; object-fit: contain; transition: transform .6s cubic-bezier(.2, .7, .2, 1); } }
 .fm__card:hover .fm__media::after { opacity: 1; }
 .fm__card:hover .fm__media img { transform: scale(1.08); }
 .fm__btn { display: inline-flex; align-items: center; gap: .4rem; margin-top: .75rem; padding: .6rem 1.4rem; border-radius: var(--radius-pill); font-weight: 700; font-size: var(--font-size-sm); text-decoration: none; color: var(--color-on-primary); background: var(--color-primary); transition: gap .25s ease, background .25s ease, box-shadow .25s ease;
@@ -68,3 +68,11 @@
 @keyframes ab-bob { to { transform: translateY(-.6rem); } }
 @keyframes ab-rise { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(-12rem); } }
 @media (prefers-reduced-motion: reduce) { .adv__list li, .fm__card, .vm__bubble { animation: none; } .intro__photo img, .vm__card, .vm__media img, .fm__card, .fm__media img, .adv__list li { transition: none; } }
+
+/* ---------- text sections ---------- */
+.ab-title { text-align: center; margin-bottom: 1.5rem; }
+.ab-text { text-align: center; h2 { margin-inline: auto; } > p { max-width: 48rem; margin-inline: auto; color: var(--color-text-muted); } }
+.ab-chips { list-style: none; margin: 1.5rem auto 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; max-width: 52rem;
+  li { padding: .6rem 1.1rem; border: 1px solid var(--color-border); border-radius: var(--radius-pill); background: var(--color-surface); font-weight: 600; font-size: var(--font-size-sm); } }
+.ab-photos { list-style: none; margin: 1.5rem auto; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); max-width: 62rem;
+  img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 1rem; } }

@@ -22,6 +22,9 @@ export const PRODUCT_LINKS: NavLink[] = [
   { label: 'Carbon filters', path: '/products/carbon-filters' },
   { label: 'RO water purifiers', path: '/products/ro-water-purifiers' },
   { label: 'Commercial RO plant', path: '/products/commercial-ro-plant' },
+  { label: 'Industrial RO plants', path: '/industrial-ro-plants' },
+  { label: 'Water treatment plants', path: '/industrial-water-treatment-plants' },
+  { label: 'RO plant services', path: '/ro-plant-services' },
 ];
 
 export const COMPANY_LINKS: NavLink[] = [

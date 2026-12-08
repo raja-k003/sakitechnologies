@@ -7,8 +7,8 @@
   <div class="container">
     <app-breadcrumbs [items]="breadcrumbs" />
     <p class="ct-eyebrow">Contact</p>
-    <h1 id="ct-title">Contact us and book a free water test</h1>
-    <p class="lead">Call, WhatsApp or send a message. We reply within one working day.</p>
+    <h1 id="ct-title">Contact Us for Industrial &amp; Commercial RO Solutions</h1>
+    <p class="lead">Talk to an industrial RO plant supplier in Chennai. Call, WhatsApp or send your requirements, and we reply within one working day.</p>
     @if (status(); as s) {
       <p class="ct-status" [class.is-open]="s.open"><span class="ct-status__dot" aria-hidden="true"></span>{{ s.text }}</p>
     }
@@ -48,30 +48,37 @@
   </ul>
 </section>
 
+<section class="section ct-intro" aria-labelledby="consult-title">
+  <div class="container">
+    <h2 id="consult-title">Request a free consultation</h2>
+    <p>We offer a free on-site water test and survey. For industrial RO plant installation in Chennai, we look at your water source, daily demand and available space before recommending a system.</p>
+  </div>
+</section>
+
 <div class="section ct-main">
   <div class="container ct-layout">
     <section class="ct-form" aria-labelledby="form-title">
       <span class="ct-form__badge" aria-hidden="true"><app-icon name="mail" [size]="22" /></span>
-      <h2 id="form-title">Send us a message</h2>
-      <p class="muted">Tell us about your water and we will get back to you within one working day.</p>
-      <app-enquiry-form kind="contact" idPrefix="contact" />
+      <h2 id="form-title">Request a project quotation</h2>
+      <p class="muted">Share your project details for a commercial RO plant quotation or an industrial water treatment plant proposal.</p>
+      <app-enquiry-form kind="contact" idPrefix="contact" submitLabel="Request quotation" />
     </section>
 
     <section class="ct-info" aria-labelledby="reach-title">
-      <h2 id="reach-title">Reach us directly</h2>
+      <h2 id="reach-title">Industrial RO plant contact details</h2>
       <address class="ct-details">
         <div class="item">
           <span class="item__icon"><app-icon name="pin" [size]="22" /></span>
-          <div><h3>Visit</h3><p>{{ address }}</p><a class="item__link" [href]="mapsUrl" target="_blank" rel="noopener">Get directions <app-icon name="arrow-right" [size]="14" /><span class="visually-hidden">(opens Google Maps in a new tab)</span></a></div>
+          <div><h3>Company address</h3><p>{{ address }}</p><a class="item__link" [href]="mapsUrl" target="_blank" rel="noopener">Get directions <app-icon name="arrow-right" [size]="14" /><span class="visually-hidden">(opens Google Maps in a new tab)</span></a></div>
         </div>
         <div class="item">
           <span class="item__icon item__icon--wa"><app-icon name="whatsapp" [size]="22" /></span>
-          <div><h3>WhatsApp</h3><p><a [href]="wa" target="_blank" rel="noopener">{{ site.whatsapp.display }} <span class="visually-hidden">(opens in a new tab)</span></a></p></div>
+          <div><h3>WhatsApp contact</h3><p><a [href]="wa" target="_blank" rel="noopener">{{ site.whatsapp.display }} <span class="visually-hidden">(opens in a new tab)</span></a></p></div>
         </div>
         <div class="item">
           <span class="item__icon"><app-icon name="phone" [size]="22" /></span>
           <div>
-            <h3>Call</h3>
+            <h3>Phone number</h3>
             @for (p of site.phones; track p.e164) {
               <p><a [href]="'tel:' + p.e164">{{ p.display }}</a></p>
             }
@@ -79,19 +86,20 @@
         </div>
         <div class="item">
           <span class="item__icon"><app-icon name="mail" [size]="22" /></span>
-          <div><h3>Email</h3><p><a [href]="'mailto:' + site.email">{{ site.email }}</a></p></div>
+          <div><h3>Email address</h3><p><a [href]="'mailto:' + site.email">{{ site.email }}</a></p></div>
         </div>
         <div class="item">
           <span class="item__icon"><app-icon name="clock" [size]="22" /></span>
-          <div><h3>Opening hours</h3><p>{{ site.hours.label }}<br />Closed on Sundays</p></div>
+          <div><h3>Business hours</h3><p>{{ site.hours.label }}<br />Closed on Sundays</p></div>
         </div>
       </address>
     </section>
   </div>
 </div>
 
-<section class="ct-map" aria-label="Map">
+<section class="ct-map" aria-labelledby="map-title">
   <div class="container">
+    <h2 id="map-title">Find your water treatment plant supplier in Chennai on Google Maps</h2>
     <div class="ct-map__frame">
       <iframe [src]="mapEmbedUrl" title="Map showing the Saki Technologies location in Ayanavaram, Chennai" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       <a class="ct-map__btn" [href]="mapsUrl" target="_blank" rel="noopener"><app-icon name="pin" [size]="16" /> Open in Google Maps <span class="visually-hidden">(opens in a new tab)</span></a>

@@ -40,10 +40,26 @@ const ALL_ITEMS: ListItem[] = [
     name: 'RO water purifiers',
     summary: 'RO + UV purifiers with alkaline and copper stages from Kent, Aqua and Euro.',
     link: '/products/ro-water-purifiers',
-    image: { src: '/assets/products/ro-water-purifier.webp', alt: 'Aqua Innovica RO water purifier' },
+    image: { src: '/assets/products/aqua-innovica-ro-water-purifier.webp', alt: 'Aqua Innovica RO water purifier' },
     fromPrice: 9990,
     category: 'purifiers',
     tag: label('purifiers'),
+  },
+  {
+    name: 'Industrial RO Plant',
+    summary: 'Custom-built reverse osmosis plants from 1,000 LPH upwards for factories, processing units and large institutions.',
+    link: '/industrial-ro-plants',
+    image: { src: '/assets/products/commercial-ro-plant.webp', alt: 'Reverse osmosis plant with filter vessels, cartridge filters and pump' },
+    category: 'industrial',
+    tag: label('industrial'),
+  },
+  {
+    name: 'Industrial Water Treatment Plant',
+    summary: 'Filtration, softening and reverse osmosis stages designed from your raw water analysis.',
+    link: '/industrial-water-treatment-plants',
+    image: { src: '/assets/products/commercial-ro-plant.webp', alt: 'Water treatment plant with filter vessels, dosing tank and pump' },
+    category: 'industrial',
+    tag: label('industrial'),
   },
 ];
 
@@ -56,7 +72,7 @@ const ALL_ITEMS: ListItem[] = [
       [breadcrumbs]="breadcrumbs"
       eyebrow="Products"
       title="Water softeners, filters and purifiers"
-      lead="Compare our range and starting prices. Every system is sized for your water after a free on-site test."
+      lead="Compare our range and starting prices, including commercial and industrial RO plant machines. Every system is sized for your water after a free on-site test."
     />
     <section class="section">
       <div class="container">
@@ -76,7 +92,7 @@ const ALL_ITEMS: ListItem[] = [
 
         @if (items().length) {
           <ul class="grid card-list">
-            @for (p of items(); track p.link; let i = $index) {
+            @for (p of items(); track p.name; let i = $index) {
               <li>
                 <app-product-card [name]="p.name" [summary]="p.summary" [link]="p.link" [image]="p.image" [fromPrice]="p.fromPrice" [tag]="p.tag" [priority]="i < 3" />
               </li>

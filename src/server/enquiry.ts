@@ -37,6 +37,11 @@ export async function handleEnquiry(req: Request, res: Response): Promise<void> 
     email: str(body['email'], 120),
     phone: str(body['phone'], 20),
     position: str(body['position'], 80),
+    company: str(body['company'], 120),
+    industry: str(body['industry'], 80),
+    capacity: str(body['capacity'], 40),
+    waterSource: str(body['waterSource'], 40),
+    location: str(body['location'], 120),
     message: str(body['message'], 2000),
   };
   const valid =

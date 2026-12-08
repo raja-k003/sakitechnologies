@@ -51,6 +51,42 @@
       }
     </div>
 
+    @if (kind() === 'contact') {
+      <div class="form__row">
+        <div class="field">
+          <label [for]="id('company')">Company name</label>
+          <input [id]="id('company')" type="text" formControlName="company" autocomplete="organization" maxlength="120" />
+        </div>
+        <div class="field">
+          <label [for]="id('industry')">Industry type</label>
+          <select [id]="id('industry')" formControlName="industry">
+            <option value="">Select an industry</option>
+            @for (o of industries; track o) { <option [value]="o">{{ o }}</option> }
+          </select>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="field">
+          <label [for]="id('capacity')">Required RO plant capacity</label>
+          <select [id]="id('capacity')" formControlName="capacity">
+            <option value="">Select a capacity</option>
+            @for (o of capacities; track o) { <option [value]="o">{{ o }}</option> }
+          </select>
+        </div>
+        <div class="field">
+          <label [for]="id('waterSource')">Raw water source</label>
+          <select [id]="id('waterSource')" formControlName="waterSource">
+            <option value="">Select a source</option>
+            @for (o of waterSources; track o) { <option [value]="o">{{ o }}</option> }
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label [for]="id('location')">Location</label>
+        <input [id]="id('location')" type="text" formControlName="location" autocomplete="address-level2" maxlength="120" />
+      </div>
+    }
+
     @if (positions().length) {
       <div class="field">
         <label [for]="id('position')">Position <span class="req" aria-hidden="true">*</span></label>
@@ -68,11 +104,11 @@
     }
 
     <div class="field">
-      <label [for]="id('message')">Message <span class="req" aria-hidden="true">*</span></label>
+      <label [for]="id('message')">{{ kind() === 'contact' ? 'Project requirements' : 'Message' }} <span class="req" aria-hidden="true">*</span></label>
       <textarea [id]="id('message')" formControlName="message" rows="5" required
         [attr.aria-invalid]="showError('message')"
         [attr.aria-describedby]="(showError('message') ? id('message-err') + ' ' : '') + id('message-hint')"></textarea>
-      <p class="hint" [id]="id('message-hint')">Tell us about your water source (borewell, sump, Metro water) and any problems you see.</p>
+      <p class="hint" [id]="id('message-hint')">{{ kind() === 'contact' ? 'Tell us your daily water demand, what the water is used for and any problems you see.' : 'Tell us about your water source (borewell, sump, Metro water) and any problems you see.' }}</p>
       @if (showError('message')) {
         <p class="error" [id]="id('message-err')"><app-icon name="alert" [size]="14" />{{ errorFor('message') }}</p>
       }

@@ -9,6 +9,11 @@ export interface Enquiry {
   phone: string;
   message: string;
   position?: string;
+  company?: string;
+  industry?: string;
+  capacity?: string;
+  waterSource?: string;
+  location?: string;
   /** Honeypot: must stay empty. Bots tend to fill every field. */
   website?: string;
 }

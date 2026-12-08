@@ -45,9 +45,19 @@ export class EnquiryForm {
     email: ['', [Validators.required, Validators.email, Validators.maxLength(120)]],
     phone: ['', [Validators.required, Validators.pattern(PHONE_PATTERN)]],
     position: [''],
+    // Project details, shown on the contact form only.
+    company: ['', Validators.maxLength(120)],
+    industry: [''],
+    capacity: [''],
+    waterSource: [''],
+    location: ['', Validators.maxLength(120)],
     message: ['', [Validators.required, Validators.minLength(10), Validators.maxLength(2000)]],
     website: [''], // honeypot
   });
+
+  protected readonly industries = ['Manufacturing / factory', 'Food and beverage', 'Pharmaceutical', 'Hospital / healthcare', 'Hotel / restaurant', 'Educational institution', 'Apartment / residential', 'Office / commercial', 'Other'];
+  protected readonly capacities = ['25–250 LPH', '250–1,000 LPH', '1,000–5,000 LPH', 'Above 5,000 LPH', 'Not sure'];
+  protected readonly waterSources = ['Borewell', 'Municipal / Metro water', 'Tanker water', 'Open well', 'Mixed sources', 'Not sure'];
 
   protected id(name: string): string {
     return `${this.idPrefix()}-${name}`;
@@ -61,7 +71,7 @@ export class EnquiryForm {
   protected errorFor(name: keyof typeof this.form.controls): string {
     const e = this.form.controls[name].errors;
     if (!e) return '';
-    const labels: Record<string, string> = { name: 'your name', email: 'your email address', phone: 'your phone number', message: 'a message', position: 'a position' };
+    const labels: Record<string, string> = { name: 'your name', email: 'your email address', phone: 'your phone number', message: this.kind() === 'contact' ? 'your project requirements' : 'a message', position: 'a position' };
     if (e['required']) return `Please enter ${labels[name]}.`;
     if (e['email']) return 'Please enter a valid email address, like name@example.com.';
     if (e['pattern']) return 'Please enter a valid phone number, like +91 86107 57583.';

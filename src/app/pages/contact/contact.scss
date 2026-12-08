@@ -51,6 +51,9 @@ li:nth-child(2) .qc { animation-delay: .07s; } li:nth-child(3) .qc { animation-d
 .item__icon--wa { color: #1f7a4d; background: #e3f4ea; }
 .item__link { display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; font-size: var(--font-size-sm); text-decoration: none; transition: gap .25s ease; &:hover { gap: .55rem; } }
 
+.ct-intro { padding-bottom: 0; text-align: center; p { max-width: 44rem; margin-inline: auto; color: var(--color-text-muted); } }
+.ct-intro + .ct-main { padding-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+
 /* ---------- map ---------- */
 .ct-map { padding-bottom: clamp(3rem, 2rem + 4vw, 5.5rem); }
 .ct-map__frame { position: relative; overflow: hidden; border-radius: 1.75rem; aspect-ratio: 16 / 7; min-height: 18rem; background: var(--color-surface-alt); border: 1px solid var(--color-border); box-shadow: 0 22px 50px color-mix(in srgb, var(--color-primary) 14%, transparent);

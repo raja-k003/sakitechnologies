@@ -3,6 +3,7 @@ import { NgOptimizedImage, isPlatformBrowser } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { PAGES } from '../../core/config/pages';
 import { SITE } from '../../core/config/site.config';
+import { GALLERY } from '../../core/data/content';
 import { image } from '../../core/data/images';
 import { crumbs } from '../../core/seo/breadcrumbs';
 import { SeoService } from '../../core/seo/seo.service';
@@ -24,7 +25,7 @@ export class About {
 
   protected readonly site = SITE;
   protected readonly breadcrumbs = crumbs({ label: 'About us' });
-  protected readonly img = image('saki-team-installation', 'Technician fitting pipework on a newly installed RO water treatment plant');
+  protected readonly img = image('technician-ro-plant-installation', 'Technician fitting pipework on a newly installed RO water treatment plant');
 
   /** Figures shown on the intro stats band. */
   protected readonly stats = [
@@ -34,25 +35,26 @@ export class About {
   ];
   protected readonly counts = signal(this.stats.map((s) => s.target));
 
-  protected readonly benefits = [
-    { title: 'Prevents plumbing issues', text: 'Stops scale deposition on fittings.' },
-    { title: 'Preserves utensil shine', text: 'Maintains shine for longer.' },
-    { title: 'Pipeline protection', text: 'Prevents corrosion and scale build-up.' },
-    { title: 'Easy installation, lightweight', text: 'Quick setup, no civil work needed.' },
-    { title: 'Zero maintenance', text: 'No replacements required.' },
-    { title: 'Energy efficient', text: 'Operates without electricity (manual models), cutting bills.' },
-    { title: 'Convenient recharging, low-pressure use', text: 'Simple recharge; soft water even at low pressures.' },
+  protected readonly industries = ['Factories and manufacturing', 'Food processing and bottling', 'Pharmaceutical units', 'Hospitals and clinics', 'Hotels and restaurants', 'Schools and colleges', 'Apartments', 'Offices'];
+  protected readonly projects = GALLERY.slice(0, 6);
+  protected readonly reasons = [
+    { title: 'Experience', text: `${SITE.yearsOfExperience} years in water treatment.` },
+    { title: 'Water tested first', text: 'A free on-site water test before we recommend a system.' },
+    { title: 'Sized to your needs', text: 'Capacity and stages chosen for your water and daily demand.' },
+    { title: 'Installation included', text: 'We install and commission the system on site.' },
+    { title: 'Warranty', text: `A ${SITE.warrantyYears}-year warranty.` },
+    { title: 'After-sales support', text: 'Servicing and annual maintenance contracts.' },
   ];
 
   protected readonly filters = [
-    { name: 'Water softener', link: '/products/water-softeners', img: '/images/filtration-water-softener.webp', alt: 'A child filling a glass with water from a kitchen tap',
-      text: 'Unlock the magic of water softeners with us. Bid farewell to hard water issues as our advanced systems redefine your water, ensuring a home filled with clarity and comfort.' },
-    { name: 'Sand filter', link: '/products/sand-filters', img: '/images/filtration-sand-filter.webp', alt: 'Sand filter cartridges beside glasses of unfiltered and filtered water',
-      text: 'Explore the epitome of water purification with our cutting-edge sand filter. Immerse yourself in unparalleled filtration excellence, ensuring crystal-clear water that redefines your aquatic experience.' },
-    { name: 'Iron filter', link: '/products/iron-filters', img: '/images/filtration-iron-filter.webp', alt: 'Three glasses showing iron-stained water becoming clear',
-      text: 'Eradicate iron-related water concerns with our advanced filter. Enjoy the confidence of iron-free water, ensuring the purity and quality your home deserves. Experience water, refined.' },
-    { name: 'Carbon filter', link: '/products/carbon-filters', img: '/images/filtration-carbon-filter.webp', alt: 'A glass of clear water in front of carbon filter cartridges',
-      text: 'Step into a world of pristine water with our cutting-edge carbon filter. Immerse yourself in the purity and freshness as our filter transforms your water into a crystal-clear elixir.' },
+    { name: 'Water softener', link: '/products/water-softeners', img: '/assets/products/water-softener-plant-chennai.webp', alt: 'Twin water softener vessels installed on a terrace',
+      text: 'Removes calcium and magnesium hardness to limit scale on pipes, boilers, kitchen and laundry equipment.' },
+    { name: 'Sand filter', link: '/products/sand-filters', img: '/assets/products/industrial-pressure-sand-filter.webp', alt: 'Industrial pressure sand filter vessels',
+      text: 'Traps suspended solids and turbidity from borewell, tanker and sump water.' },
+    { name: 'Iron filter', link: '/products/iron-filters', img: '/assets/products/iron-removal-filter-plant.webp', alt: 'Iron removal filter vessels',
+      text: 'Reduces iron that stains fittings, tiles and fabrics and can foul equipment.' },
+    { name: 'Carbon filter', link: '/products/carbon-filters', img: '/assets/products/industrial-activated-carbon-filter.webp', alt: 'Industrial activated carbon filter vessels',
+      text: 'Activated carbon reduces chlorine, odour and organic matter.' },
   ];
 
   constructor() {
