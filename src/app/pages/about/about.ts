@@ -24,7 +24,7 @@ export class About {
 
   protected readonly site = SITE;
   protected readonly breadcrumbs = crumbs({ label: 'About us' });
-  protected readonly img = image('saki-team-installation', 'Saki Technologies team beside a newly installed water softener');
+  protected readonly img = image('saki-team-installation', 'Technician fitting pipework on a newly installed RO water treatment plant');
 
   /** Figures shown on the intro stats band. */
   protected readonly stats = [

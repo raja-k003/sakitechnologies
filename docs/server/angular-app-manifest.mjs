@@ -12,242 +12,242 @@ export default {
   {
     "renderMode": 2,
     "preload": [
-      "chunk-r7afe2la.js",
-      "chunk-Bw6e88DX.js"
+      "chunk-7hdGBrfi.js",
+      "chunk-29DdzeDc.js"
     ],
     "route": "/about"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-BCZ0u2RJ.js",
-      "chunk-Bw6e88DX.js"
+      "chunk-ChCjyjXH.js",
+      "chunk-29DdzeDc.js"
     ],
     "route": "/services"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-Do7ay8vC.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js"
+      "chunk-CwDarIUH.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js"
     ],
     "route": "/how-it-works"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-ZyFNXX4o.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-gCnidcnd.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-DGIfJcOc.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-D-EUzABp.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-BD4N2X5h.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js"
+      "chunk-Ci7wg1qR.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js"
     ],
     "route": "/products/ro-water-purifiers"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/water-softeners"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/purolite-softener-resin"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/sand-filters"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/iron-filters"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/carbon-filters"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/commercial-ro-plant"
   },
   {
     "renderMode": 0,
     "preload": [
-      "chunk-C2UtdaeL.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-BgwQI-oC.js"
+      "chunk-ylr6lXBz.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-DjV57tfp.js"
     ],
     "route": "/products/*"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-DixNSEoj.js",
+      "chunk-BAuS6F4I.js",
       "chunk-D3nM601u.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js"
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js"
     ],
     "route": "/calculator"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-Mz1Dk7Lq.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-gCnidcnd.js",
-      "chunk-CRQna_Y_.js"
+      "chunk-Cgev0e1i.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-D-EUzABp.js",
+      "chunk-DWvySjUS.js"
     ],
     "route": "/testimonials"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-CwnQHJNo.js",
+      "chunk-f52B-Ccs.js",
       "chunk-D3nM601u.js",
-      "chunk-CmNCs9wU.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js"
+      "chunk-CeZj7XME.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js"
     ],
     "route": "/faq"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-H3Fc_Fqc.js",
+      "chunk-ByQfeggu.js",
       "chunk-D3nM601u.js",
-      "chunk-CmNCs9wU.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js",
-      "chunk-gCnidcnd.js"
+      "chunk-CeZj7XME.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js",
+      "chunk-D-EUzABp.js"
     ],
     "route": "/careers"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-mwZE5ut0.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-CkcJG8gm.js"
+      "chunk-B_Naf-Sw.js",
+      "chunk-29DdzeDc.js",
+      "chunk-CTFW2v7R.js"
     ],
     "route": "/gallery"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-hmU20yze.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-gCnidcnd.js",
-      "chunk-DEPR48mH.js"
+      "chunk-BR_wQEHK.js",
+      "chunk-29DdzeDc.js",
+      "chunk-D-EUzABp.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-T7kNe_81.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-DEPR48mH.js"
+      "chunk-CVOuIlkb.js",
+      "chunk-29DdzeDc.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog/signs-of-hard-water"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-T7kNe_81.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-DEPR48mH.js"
+      "chunk-CVOuIlkb.js",
+      "chunk-29DdzeDc.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog/water-softener-maintenance-tips"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-T7kNe_81.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-DEPR48mH.js"
+      "chunk-CVOuIlkb.js",
+      "chunk-29DdzeDc.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog/choosing-the-right-water-softener"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-T7kNe_81.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-DEPR48mH.js"
+      "chunk-CVOuIlkb.js",
+      "chunk-29DdzeDc.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog/iron-in-borewell-water"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-T7kNe_81.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-DEPR48mH.js"
+      "chunk-CVOuIlkb.js",
+      "chunk-29DdzeDc.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog/sand-filter-vs-carbon-filter"
   },
   {
     "renderMode": 0,
     "preload": [
-      "chunk-T7kNe_81.js",
-      "chunk-Bw6e88DX.js",
-      "chunk-DEPR48mH.js"
+      "chunk-CVOuIlkb.js",
+      "chunk-29DdzeDc.js",
+      "chunk-cPW9FT6Z.js"
     ],
     "route": "/blog/*"
   },
   {
     "renderMode": 2,
     "preload": [
-      "chunk-0nWZvnjB.js",
+      "chunk-XNOrwjvz.js",
       "chunk-D3nM601u.js",
-      "chunk-CmNCs9wU.js",
-      "chunk-Bw6e88DX.js"
+      "chunk-CeZj7XME.js",
+      "chunk-29DdzeDc.js"
     ],
     "route": "/contact"
   },
@@ -258,38 +258,38 @@ export default {
       "Cache-Control": "no-store"
     },
     "preload": [
-      "chunk-DuhyLqiz.js"
+      "chunk-5QNyZMay.js"
     ],
     "route": "/**"
   }
 ],
   entryPointToBrowserMapping: undefined,
   assets: {
-    "index.csr.html": {size: 16835, hash: "ef20190ab7f89150", text: () => import("./assets-chunks/index_csr_html.mjs").then(m => m.default)},
-    "index.server.html": {size: 15015, hash: "2f64f255b4b24136", text: () => import("./assets-chunks/index_server_html.mjs").then(m => m.default)},
-    "index.html": {size: 265928, hash: "823703def2d46181", text: () => import("./assets-chunks/index_html.mjs").then(m => m.default)},
-    "about/index.html": {size: 114406, hash: "91d07383e5329f50", text: () => import("./assets-chunks/about_index_html.mjs").then(m => m.default)},
-    "products/index.html": {size: 112722, hash: "7762eca10263d280", text: () => import("./assets-chunks/products_index_html.mjs").then(m => m.default)},
-    "products/ro-water-purifiers/index.html": {size: 107002, hash: "26095796dacaba5f", text: () => import("./assets-chunks/products_ro-water-purifiers_index_html.mjs").then(m => m.default)},
-    "services/index.html": {size: 136526, hash: "34076f45d9c31064", text: () => import("./assets-chunks/services_index_html.mjs").then(m => m.default)},
-    "how-it-works/index.html": {size: 110041, hash: "c252ce7d6582e8c6", text: () => import("./assets-chunks/how-it-works_index_html.mjs").then(m => m.default)},
-    "calculator/index.html": {size: 103441, hash: "4131df70881c6e6e", text: () => import("./assets-chunks/calculator_index_html.mjs").then(m => m.default)},
-    "testimonials/index.html": {size: 110889, hash: "683e135d8cd528bc", text: () => import("./assets-chunks/testimonials_index_html.mjs").then(m => m.default)},
-    "blog/choosing-the-right-water-softener/index.html": {size: 126225, hash: "3b835356b7bcf331", text: () => import("./assets-chunks/blog_choosing-the-right-water-softener_index_html.mjs").then(m => m.default)},
-    "blog/iron-in-borewell-water/index.html": {size: 125522, hash: "fd6e8c088aa1b425", text: () => import("./assets-chunks/blog_iron-in-borewell-water_index_html.mjs").then(m => m.default)},
-    "gallery/index.html": {size: 124868, hash: "eaf3a266f7941d54", text: () => import("./assets-chunks/gallery_index_html.mjs").then(m => m.default)},
-    "blog/index.html": {size: 113000, hash: "9f544f1b9bda11f2", text: () => import("./assets-chunks/blog_index_html.mjs").then(m => m.default)},
-    "products/water-softeners/index.html": {size: 115707, hash: "d2bced895f1378ec", text: () => import("./assets-chunks/products_water-softeners_index_html.mjs").then(m => m.default)},
-    "products/purolite-softener-resin/index.html": {size: 107627, hash: "f565a81ac96042eb", text: () => import("./assets-chunks/products_purolite-softener-resin_index_html.mjs").then(m => m.default)},
-    "products/carbon-filters/index.html": {size: 109687, hash: "c126869bf91c4d13", text: () => import("./assets-chunks/products_carbon-filters_index_html.mjs").then(m => m.default)},
-    "products/commercial-ro-plant/index.html": {size: 112827, hash: "52b101b6c729d175", text: () => import("./assets-chunks/products_commercial-ro-plant_index_html.mjs").then(m => m.default)},
-    "blog/signs-of-hard-water/index.html": {size: 125842, hash: "2bf2594a25216fbd", text: () => import("./assets-chunks/blog_signs-of-hard-water_index_html.mjs").then(m => m.default)},
-    "blog/water-softener-maintenance-tips/index.html": {size: 125308, hash: "5979715166721024", text: () => import("./assets-chunks/blog_water-softener-maintenance-tips_index_html.mjs").then(m => m.default)},
-    "products/sand-filters/index.html": {size: 113113, hash: "400c27246e00c444", text: () => import("./assets-chunks/products_sand-filters_index_html.mjs").then(m => m.default)},
-    "products/iron-filters/index.html": {size: 109611, hash: "aa41f01009a57cc4", text: () => import("./assets-chunks/products_iron-filters_index_html.mjs").then(m => m.default)},
-    "blog/sand-filter-vs-carbon-filter/index.html": {size: 125097, hash: "de152643dea22c2c", text: () => import("./assets-chunks/blog_sand-filter-vs-carbon-filter_index_html.mjs").then(m => m.default)},
-    "contact/index.html": {size: 117126, hash: "7806e0bd4b919b0a", text: () => import("./assets-chunks/contact_index_html.mjs").then(m => m.default)},
-    "faq/index.html": {size: 103502, hash: "8524933cfa5405ae", text: () => import("./assets-chunks/faq_index_html.mjs").then(m => m.default)},
-    "careers/index.html": {size: 103073, hash: "154ef6e047ab196d", text: () => import("./assets-chunks/careers_index_html.mjs").then(m => m.default)}
+    "index.csr.html": {size: 16835, hash: "6727963bb3758824", text: () => import("./assets-chunks/index_csr_html.mjs").then(m => m.default)},
+    "index.server.html": {size: 15015, hash: "fcdcc0dc48d4e092", text: () => import("./assets-chunks/index_server_html.mjs").then(m => m.default)},
+    "services/index.html": {size: 136526, hash: "b1a9476ed1b97750", text: () => import("./assets-chunks/services_index_html.mjs").then(m => m.default)},
+    "how-it-works/index.html": {size: 110041, hash: "a584a991b8f332b7", text: () => import("./assets-chunks/how-it-works_index_html.mjs").then(m => m.default)},
+    "products/index.html": {size: 112722, hash: "703dcad660fd1f7e", text: () => import("./assets-chunks/products_index_html.mjs").then(m => m.default)},
+    "products/ro-water-purifiers/index.html": {size: 107002, hash: "e067973824c2710c", text: () => import("./assets-chunks/products_ro-water-purifiers_index_html.mjs").then(m => m.default)},
+    "calculator/index.html": {size: 103432, hash: "700f33ad9598cfbe", text: () => import("./assets-chunks/calculator_index_html.mjs").then(m => m.default)},
+    "testimonials/index.html": {size: 110880, hash: "ec3b6b663f4368a8", text: () => import("./assets-chunks/testimonials_index_html.mjs").then(m => m.default)},
+    "index.html": {size: 265928, hash: "7c14cc613d7a12e2", text: () => import("./assets-chunks/index_html.mjs").then(m => m.default)},
+    "about/index.html": {size: 114417, hash: "9a5f7949362d782a", text: () => import("./assets-chunks/about_index_html.mjs").then(m => m.default)},
+    "gallery/index.html": {size: 124868, hash: "e545a55d35bd5c37", text: () => import("./assets-chunks/gallery_index_html.mjs").then(m => m.default)},
+    "blog/index.html": {size: 113000, hash: "f8b192301a138d7f", text: () => import("./assets-chunks/blog_index_html.mjs").then(m => m.default)},
+    "products/water-softeners/index.html": {size: 115701, hash: "c5da68572a372dc6", text: () => import("./assets-chunks/products_water-softeners_index_html.mjs").then(m => m.default)},
+    "products/purolite-softener-resin/index.html": {size: 107624, hash: "4511e359762d5508", text: () => import("./assets-chunks/products_purolite-softener-resin_index_html.mjs").then(m => m.default)},
+    "products/carbon-filters/index.html": {size: 109688, hash: "ee9faf66d78a6759", text: () => import("./assets-chunks/products_carbon-filters_index_html.mjs").then(m => m.default)},
+    "products/commercial-ro-plant/index.html": {size: 112828, hash: "dda452ad2497c174", text: () => import("./assets-chunks/products_commercial-ro-plant_index_html.mjs").then(m => m.default)},
+    "blog/choosing-the-right-water-softener/index.html": {size: 126225, hash: "c830244b32059b04", text: () => import("./assets-chunks/blog_choosing-the-right-water-softener_index_html.mjs").then(m => m.default)},
+    "blog/iron-in-borewell-water/index.html": {size: 125522, hash: "13b14d20658e8283", text: () => import("./assets-chunks/blog_iron-in-borewell-water_index_html.mjs").then(m => m.default)},
+    "products/sand-filters/index.html": {size: 113099, hash: "30f447f608ad2593", text: () => import("./assets-chunks/products_sand-filters_index_html.mjs").then(m => m.default)},
+    "products/iron-filters/index.html": {size: 109595, hash: "321b8d1cfafae66b", text: () => import("./assets-chunks/products_iron-filters_index_html.mjs").then(m => m.default)},
+    "blog/sand-filter-vs-carbon-filter/index.html": {size: 125097, hash: "fa6c0d4c714bf8ea", text: () => import("./assets-chunks/blog_sand-filter-vs-carbon-filter_index_html.mjs").then(m => m.default)},
+    "contact/index.html": {size: 117126, hash: "6bfe5a7ff7318a8d", text: () => import("./assets-chunks/contact_index_html.mjs").then(m => m.default)},
+    "blog/signs-of-hard-water/index.html": {size: 125848, hash: "6a34dad983fe7e83", text: () => import("./assets-chunks/blog_signs-of-hard-water_index_html.mjs").then(m => m.default)},
+    "blog/water-softener-maintenance-tips/index.html": {size: 125314, hash: "dace484cbf897e76", text: () => import("./assets-chunks/blog_water-softener-maintenance-tips_index_html.mjs").then(m => m.default)},
+    "faq/index.html": {size: 103502, hash: "2a8a63fd5f7cead6", text: () => import("./assets-chunks/faq_index_html.mjs").then(m => m.default)},
+    "careers/index.html": {size: 103073, hash: "41b3ddf7e40f4a90", text: () => import("./assets-chunks/careers_index_html.mjs").then(m => m.default)}
   },
 };
